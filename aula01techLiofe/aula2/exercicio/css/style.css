@@ -1,0 +1,38 @@
+
+
+body{
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:50px;
+   
+}
+
+
+.item{ background-color: black;
+   
+    margin: 20px;
+    padding: 30px;
+    color:white;
+}
+
+h1{
+    text-align: center;
+}
+h2{
+    margin:0;
+}
+span{
+    color:#fabe01;
+}
+
+a{
+    color:#332200;
+    background-color:#fabe01;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 4px ;
+    display: inline-block;
+}
+p{
+    color:#b2b2b2;
+}
