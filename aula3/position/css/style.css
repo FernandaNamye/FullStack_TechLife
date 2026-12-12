@@ -1,0 +1,17 @@
+h1{
+    margin: 0;
+    padding: 10px;
+    background: lightblue;
+}
+.elem2{
+    position: fixed;
+    background: green;
+}
+.elem3{
+    position: relative;
+    top: 200px;
+}
+.elem4{
+    position: absolute;
+    background-color: brown;
+}
